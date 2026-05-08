@@ -1,0 +1,19 @@
+{
+  "name": "dog",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+   "dependencies": {
+    "body-parser": "^1.20.2",
+    "express": "^4.19.2",
+    "formidable": "^3.5.1",
+    "node-telegram-bot-api": "^0.66.0",
+    "socket.io": "^4.7.5"
+  }
+
